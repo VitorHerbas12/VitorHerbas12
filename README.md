@@ -1,4 +1,4 @@
-<img src="assets/banner-zamp.png" alt="ZAMP — a marca por trás das marcas que você ama" width="100%">
+<img src="assets/banner.png" alt="Ideias ganham vida em linhas de código." width="100%">
 
 # Olá, eu sou o Vitor 👋
 
