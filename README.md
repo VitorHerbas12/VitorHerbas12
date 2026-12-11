@@ -14,7 +14,7 @@ Jovem Aprendiz na **ZAMP**, em São Paulo. Gosto de transformar ideias em págin
 |---|---|---|
 | [Convite · Jovens Aprendizes ZAMP](https://github.com/VitorHerbas12/Convite_Jovens_Aprendizes) | Convite interativo em ASCII art: um astronauta viaja pelo espaço até entregar o convite. Começou como protótipo em Python e virou página web. | [convite-zamp.vercel.app](https://convite-zamp.vercel.app) |
 | [VM Portfolio](https://github.com/VitorHerbas12/vm-portfolio) | Meu portfólio de Web Design e Front-End, feito com React, Vite e Framer Motion. | [Acessar](https://vm-portfolio-dusky.vercel.app) |
-| [VM Intelligence](https://github.com/VitorHerbas12/vm-intelligence) | Dashboard pessoal de finanças, estudos e metas, sincronizado com Google Sheets via GitHub Actions. | [Acessar](https://vm-intelligence.vercel.app) |
+| [Pulso](https://github.com/VitorHerbas12/pulso) | Dashboard pessoal de finanças, metas, estudos e tarefas, com tema claro e escuro. Google Sheets + Python + GitHub Actions. | [Acessar](https://vm-intelligence.vercel.app) |
 | [Odontologia](https://github.com/VitorHerbas12/Odontologia) | Site institucional para consultório odontológico, com animações e filtros de tratamentos. | [Acessar](https://odontologia-tawny.vercel.app) |
 
 ## 🛠️ Tecnologias
